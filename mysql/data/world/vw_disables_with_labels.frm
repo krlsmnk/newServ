@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select (case when (`world`.`disables`.`sourceType` = 0) then \'DISABLE_TYPE_SPELL\' when (`world`.`disables`.`sourceType` = 1) then \'DISABLE_TYPE_QUEST\' when (`world`.`disables`.`sourceType` = 2) then \'DISABLE_TYPE_MAP\' when (`world`.`disables`.`sourceType` = 3) then \'DISABLE_TYPE_BATTLEGROUND\' when (`world`.`disables`.`sourceType` = 4) then \'DISABLE_TYPE_ACHIEVEMENT_CRITERIA\' when (`world`.`disables`.`sourceType` = 5) then \'DISABLE_TYPE_OUTDOORPVP\' when (`world`.`disables`.`sourceType` = 6) then \'DISABLE_TYPE_VMAP\' when (`world`.`disables`.`sourceType` = 7) then \'DISABLE_TYPE_MMAP\' when (`world`.`disables`.`sourceType` = 8) then \'DISABLE_TYPE_LFG_MAP\' else `world`.`disables`.`sourceType` end) AS `sourceType`,`world`.`disables`.`entry` AS `entry`,`world`.`disables`.`flags` AS `flags`,`world`.`disables`.`params_0` AS `params_0`,`world`.`disables`.`params_1` AS `params_1`,`world`.`disables`.`comment` AS `comment` from `world`.`disables`
+md5=4e9ea25a10e6b202d03f645330b6bec7
+updatable=1
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2022-09-23 20:59:52
+create-version=1
+source=select (case when (`disables`.`sourceType` = 0) then \'DISABLE_TYPE_SPELL\' when (`disables`.`sourceType` = 1) then \'DISABLE_TYPE_QUEST\' when (`disables`.`sourceType` = 2) then \'DISABLE_TYPE_MAP\' when (`disables`.`sourceType` = 3) then \'DISABLE_TYPE_BATTLEGROUND\' when (`disables`.`sourceType` = 4) then \'DISABLE_TYPE_ACHIEVEMENT_CRITERIA\' when (`disables`.`sourceType` = 5) then \'DISABLE_TYPE_OUTDOORPVP\' when (`disables`.`sourceType` = 6) then \'DISABLE_TYPE_VMAP\' when (`disables`.`sourceType` = 7) then \'DISABLE_TYPE_MMAP\' when (`disables`.`sourceType` = 8) then \'DISABLE_TYPE_LFG_MAP\' else `disables`.`sourceType` end) AS `sourceType`,`disables`.`entry` AS `entry`,`disables`.`flags` AS `flags`,`disables`.`params_0` AS `params_0`,`disables`.`params_1` AS `params_1`,`disables`.`comment` AS `comment` from `disables`
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select (case when (`world`.`disables`.`sourceType` = 0) then \'DISABLE_TYPE_SPELL\' when (`world`.`disables`.`sourceType` = 1) then \'DISABLE_TYPE_QUEST\' when (`world`.`disables`.`sourceType` = 2) then \'DISABLE_TYPE_MAP\' when (`world`.`disables`.`sourceType` = 3) then \'DISABLE_TYPE_BATTLEGROUND\' when (`world`.`disables`.`sourceType` = 4) then \'DISABLE_TYPE_ACHIEVEMENT_CRITERIA\' when (`world`.`disables`.`sourceType` = 5) then \'DISABLE_TYPE_OUTDOORPVP\' when (`world`.`disables`.`sourceType` = 6) then \'DISABLE_TYPE_VMAP\' when (`world`.`disables`.`sourceType` = 7) then \'DISABLE_TYPE_MMAP\' when (`world`.`disables`.`sourceType` = 8) then \'DISABLE_TYPE_LFG_MAP\' else `world`.`disables`.`sourceType` end) AS `sourceType`,`world`.`disables`.`entry` AS `entry`,`world`.`disables`.`flags` AS `flags`,`world`.`disables`.`params_0` AS `params_0`,`world`.`disables`.`params_1` AS `params_1`,`world`.`disables`.`comment` AS `comment` from `world`.`disables`

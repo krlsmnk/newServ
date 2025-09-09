@@ -1,2 +1,10 @@
 /data/*
 !/data/dbc/
+/_Server/*
+/Core/*
+!/Core/worldserver.conf
+/HeidiSQL/*
+/mysql/bin/*
+/mysql/include/*
+/mysql/lib/*
+/Tools/*

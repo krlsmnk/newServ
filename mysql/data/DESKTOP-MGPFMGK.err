@@ -1,0 +1,1286 @@
+2022-01-27T20:13:08.145554Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-27T20:13:08.226673Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 11088 ...
+2022-01-27T20:13:08.589735Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-27T20:13:08.593250Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-27T20:13:08.595096Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-27T20:13:08.595742Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-27T20:13:08.606843Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-27T20:13:08.629153Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-27T20:13:08.678163Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-27T20:13:08.704079Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-27T20:13:08.825310Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-27T20:13:08.862689Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 234640849
+2022-01-27T20:13:08.864268Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 234640858
+2022-01-27T20:13:08.879806Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-27T20:13:08.881112Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-27T20:13:10.448052Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-27T20:13:10.449545Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-27T20:13:10.451444Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-27T20:13:10.813577Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-27T20:13:10.819009Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-27T20:13:10.819353Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-27T20:13:10.819801Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-27T20:13:10.872751Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-27T20:13:10.958056Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 234640858
+2022-01-27T20:13:11.062503Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-27T20:13:11.231780Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-27T20:13:12.100770Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220127 16:13:12
+2022-01-27T20:13:12.192769Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-27T20:13:12.193522Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-27T20:13:12.231461Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-27T20:13:12.232879Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-27T20:13:12.292044Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-27T20:13:12.293908Z 0 [Note] IPv6 is available.
+2022-01-27T20:13:12.294142Z 0 [Note]   - '::' resolves to '::';
+2022-01-27T20:13:12.294360Z 0 [Note] Server socket created on IP: '::'.
+2022-01-27T20:13:12.962899Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-27T20:13:12.963392Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-27T20:38:23.777805Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-27T20:38:23.778080Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 5712 ...
+2022-01-27T20:38:23.781708Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-27T20:38:23.782060Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-27T20:38:23.782264Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-27T20:38:23.782543Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-27T20:38:23.783015Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-27T20:38:23.783291Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-27T20:38:23.784625Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-27T20:38:23.789209Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-27T20:38:23.915367Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-27T20:38:23.938613Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 255944971
+2022-01-27T20:38:23.939703Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 255944980
+2022-01-27T20:38:23.940774Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-27T20:38:23.941604Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-27T20:38:24.900838Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-27T20:38:24.901172Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-27T20:38:24.901555Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-27T20:38:25.514392Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-27T20:38:25.519510Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-27T20:38:25.519865Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-27T20:38:25.520332Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-27T20:38:25.600457Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 255944980
+2022-01-27T20:38:25.601132Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-27T20:38:25.601244Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-27T20:38:25.928836Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-27T20:38:25.930931Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-27T20:38:25.932496Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-27T20:38:25.932811Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-27T20:38:25.934104Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-27T20:38:25.934473Z 0 [Note] IPv6 is available.
+2022-01-27T20:38:25.934660Z 0 [Note]   - '::' resolves to '::';
+2022-01-27T20:38:25.934891Z 0 [Note] Server socket created on IP: '::'.
+2022-01-27T20:38:26.225415Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220127 16:38:26
+2022-01-27T20:38:26.258409Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-27T20:38:26.258761Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-27T20:38:30.844616Z 2 [Note] Access denied for user 'root'@'localhost' (using password: NO)
+2022-01-27T20:42:22.197263Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-27T20:42:22.197520Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 8296 ...
+2022-01-27T20:42:22.201091Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-27T20:42:22.201433Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-27T20:42:22.201636Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-27T20:42:22.201922Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-27T20:42:22.202397Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-27T20:42:22.202715Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-27T20:42:22.204224Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-27T20:42:22.209185Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-27T20:42:22.329892Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-27T20:42:22.353308Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 255945467
+2022-01-27T20:42:22.376694Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 255945476
+2022-01-27T20:42:22.377818Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-27T20:42:22.378651Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-27T20:42:23.293170Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-27T20:42:23.293498Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-27T20:42:23.293870Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-27T20:42:23.551753Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-27T20:42:23.556786Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-27T20:42:23.557123Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-27T20:42:23.557614Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-27T20:42:23.660189Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 255945476
+2022-01-27T20:42:23.660908Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-27T20:42:23.660936Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-27T20:42:23.876450Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-27T20:42:23.877043Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-27T20:42:23.878164Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-27T20:42:23.878465Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-27T20:42:23.879614Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-27T20:42:23.879992Z 0 [Note] IPv6 is available.
+2022-01-27T20:42:23.880205Z 0 [Note]   - '::' resolves to '::';
+2022-01-27T20:42:23.880437Z 0 [Note] Server socket created on IP: '::'.
+2022-01-27T20:42:24.063530Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220127 16:42:24
+2022-01-27T20:42:24.092243Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-27T20:42:24.092629Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-27T20:44:58.563186Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T20:44:58.563187Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T20:44:58.563196Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T20:44:58.563197Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T20:44:58.563216Z 9 [Note] Aborted connection 9 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T20:44:58.563222Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T20:44:58.606907Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error writing communication packets)
+2022-01-27T20:45:00.940904Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T20:45:00.940904Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T20:53:39.384343Z 13 [Note] Aborted connection 13 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T20:53:39.384343Z 14 [Note] Aborted connection 14 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T20:53:39.384352Z 15 [Note] Aborted connection 15 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T20:53:39.384367Z 16 [Note] Aborted connection 16 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T20:53:39.384469Z 17 [Note] Aborted connection 17 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T20:53:39.384496Z 18 [Note] Aborted connection 18 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T20:53:39.384504Z 19 [Note] Aborted connection 19 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:12:40.252240Z 22 [Note] Aborted connection 22 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:12:40.252240Z 25 [Note] Aborted connection 25 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:12:40.252240Z 24 [Note] Aborted connection 24 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:12:40.252256Z 23 [Note] Aborted connection 23 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:12:40.252272Z 26 [Note] Aborted connection 26 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:12:40.252348Z 27 [Note] Aborted connection 27 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:12:40.252353Z 28 [Note] Aborted connection 28 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:22:00.380302Z 31 [Note] Aborted connection 31 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:22:00.380302Z 33 [Note] Aborted connection 33 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:22:00.380323Z 34 [Note] Aborted connection 34 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:22:00.380333Z 32 [Note] Aborted connection 32 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:22:00.380342Z 35 [Note] Aborted connection 35 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:22:00.380427Z 36 [Note] Aborted connection 36 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:22:00.380428Z 37 [Note] Aborted connection 37 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:22:01.936714Z 11 [Note] Aborted connection 11 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:22:01.936717Z 12 [Note] Aborted connection 12 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:31:50.481577Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-27T21:31:50.481920Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 6512 ...
+2022-01-27T21:31:50.485517Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-27T21:31:50.485870Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-27T21:31:50.486091Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-27T21:31:50.486383Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-27T21:31:50.486821Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-27T21:31:50.487105Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-27T21:31:50.488431Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-27T21:31:50.492892Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-27T21:31:50.930207Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-27T21:31:50.956031Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 256880537
+2022-01-27T21:31:50.956401Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 256880546
+2022-01-27T21:31:50.956718Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-27T21:31:50.956968Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-27T21:31:52.658171Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-27T21:31:52.658546Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-27T21:31:52.658916Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-27T21:31:53.446640Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-27T21:31:53.447894Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-27T21:31:53.448243Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-27T21:31:53.448741Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-27T21:31:53.524357Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 256880546
+2022-01-27T21:31:53.525225Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-27T21:31:53.525248Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-27T21:31:53.891934Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-27T21:31:53.892855Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-27T21:31:53.893931Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-27T21:31:53.894228Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-27T21:31:53.895420Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-27T21:31:53.895767Z 0 [Note] IPv6 is available.
+2022-01-27T21:31:53.895950Z 0 [Note]   - '::' resolves to '::';
+2022-01-27T21:31:53.896183Z 0 [Note] Server socket created on IP: '::'.
+2022-01-27T21:31:54.148905Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-27T21:31:54.149588Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-27T21:31:54.157528Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220127 17:31:54
+2022-01-27T21:33:54.499733Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:33:54.499737Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T21:39:16.997849Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-27T21:39:16.998167Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 1332 ...
+2022-01-27T21:39:17.031760Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-27T21:39:17.032102Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-27T21:39:17.032301Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-27T21:39:17.032579Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-27T21:39:17.033002Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-27T21:39:17.033274Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-27T21:39:17.034650Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-27T21:39:17.039009Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-27T21:39:17.150536Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-27T21:39:17.168907Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 256880565
+2022-01-27T21:39:17.169960Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 256880574
+2022-01-27T21:39:17.171101Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-27T21:39:17.171928Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-27T21:39:18.377082Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-27T21:39:18.377410Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-27T21:39:18.377776Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-27T21:39:19.005772Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-27T21:39:19.011074Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-27T21:39:19.011490Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-27T21:39:19.011967Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-27T21:39:19.091283Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 256880574
+2022-01-27T21:39:19.093468Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-27T21:39:19.093556Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-27T21:39:19.462464Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-27T21:39:19.464597Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-27T21:39:19.469869Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-27T21:39:19.471462Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-27T21:39:19.476141Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-27T21:39:19.477347Z 0 [Note] IPv6 is available.
+2022-01-27T21:39:19.478003Z 0 [Note]   - '::' resolves to '::';
+2022-01-27T21:39:19.478975Z 0 [Note] Server socket created on IP: '::'.
+2022-01-27T21:39:19.583235Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220127 17:39:19
+2022-01-27T21:39:19.723115Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-27T21:39:19.723784Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-27T21:52:57.754924Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-27T21:52:57.755220Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 7640 ...
+2022-01-27T21:52:57.759241Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-27T21:52:57.759578Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-27T21:52:57.759777Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-27T21:52:57.760055Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-27T21:52:57.760489Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-27T21:52:57.760773Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-27T21:52:57.762239Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-27T21:52:57.767783Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-27T21:52:57.867685Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-27T21:52:57.889986Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 256880593
+2022-01-27T21:52:57.891138Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 256880602
+2022-01-27T21:52:57.892261Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-27T21:52:57.893180Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-27T21:52:58.912941Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-27T21:52:58.913279Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-27T21:52:58.913719Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-27T21:52:59.193348Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-27T21:52:59.198917Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-27T21:52:59.199253Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-27T21:52:59.199709Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-27T21:52:59.268752Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 256880602
+2022-01-27T21:52:59.270667Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-27T21:52:59.270735Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-27T21:52:59.514353Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-27T21:52:59.514872Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-27T21:52:59.516134Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-27T21:52:59.516430Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-27T21:52:59.517653Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-27T21:52:59.517998Z 0 [Note] IPv6 is available.
+2022-01-27T21:52:59.518182Z 0 [Note]   - '::' resolves to '::';
+2022-01-27T21:52:59.518414Z 0 [Note] Server socket created on IP: '::'.
+2022-01-27T21:52:59.793471Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220127 17:52:59
+2022-01-27T21:52:59.797043Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-27T21:52:59.797388Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-27T22:07:06.228850Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:07:06.228860Z 6 [Note] Aborted connection 6 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:07:06.228862Z 9 [Note] Aborted connection 9 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:07:06.228862Z 10 [Note] Aborted connection 10 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:07:06.228865Z 11 [Note] Aborted connection 11 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:07:06.228876Z 12 [Note] Aborted connection 12 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:07:06.273686Z 7 [Note] Aborted connection 7 to db: 'auth' user: 'root' host: 'localhost' (Got an error writing communication packets)
+2022-01-27T22:10:01.398922Z 14 [Note] Aborted connection 14 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:10:01.398922Z 16 [Note] Aborted connection 16 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:10:01.398936Z 15 [Note] Aborted connection 15 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:10:01.398962Z 17 [Note] Aborted connection 17 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:10:01.398978Z 18 [Note] Aborted connection 18 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:10:01.398983Z 19 [Note] Aborted connection 19 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:10:01.398991Z 20 [Note] Aborted connection 20 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:10:03.020501Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:10:03.020510Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T22:53:13.281962Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-27T22:53:13.282548Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 10568 ...
+2022-01-27T22:53:13.290924Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-27T22:53:13.291263Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-27T22:53:13.291467Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-27T22:53:13.291745Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-27T22:53:13.292168Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-27T22:53:13.292445Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-27T22:53:13.293738Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-27T22:53:13.298180Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-27T22:53:13.370289Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-27T22:53:13.393171Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 257157426
+2022-01-27T22:53:13.393517Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 257157435
+2022-01-27T22:53:13.393811Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-27T22:53:13.394058Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-27T22:53:14.634612Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-27T22:53:14.635046Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-27T22:53:14.635554Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-27T22:53:15.303826Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-27T22:53:15.305415Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-27T22:53:15.305800Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-27T22:53:15.306257Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-27T22:53:15.378087Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 257157435
+2022-01-27T22:53:15.378676Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-27T22:53:15.386877Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-27T22:53:15.837194Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-27T22:53:15.837821Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-27T22:53:15.838935Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-27T22:53:15.839302Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-27T22:53:15.840444Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-27T22:53:15.840785Z 0 [Note] IPv6 is available.
+2022-01-27T22:53:15.841009Z 0 [Note]   - '::' resolves to '::';
+2022-01-27T22:53:15.841245Z 0 [Note] Server socket created on IP: '::'.
+2022-01-27T22:53:16.108627Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-27T22:53:16.108974Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-27T22:53:16.113764Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220127 18:53:16
+2022-01-27T23:07:21.154016Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T23:07:21.154017Z 6 [Note] Aborted connection 6 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T23:07:21.154017Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T23:07:21.154100Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T23:07:21.154102Z 9 [Note] Aborted connection 9 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T23:07:21.154120Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T23:07:21.154133Z 11 [Note] Aborted connection 11 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T23:07:21.427128Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-27T23:07:21.427129Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T04:32:41.504321Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-28T04:32:41.697296Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 5452 ...
+2022-01-28T04:32:42.159176Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-28T04:32:42.159676Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-28T04:32:42.159885Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-28T04:32:42.160176Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-28T04:32:42.177399Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-28T04:32:42.197881Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-28T04:32:42.214476Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-28T04:32:42.228197Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-28T04:32:42.316221Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-28T04:32:42.340965Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 257242525
+2022-01-28T04:32:42.341327Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 257242534
+2022-01-28T04:32:42.349597Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-28T04:32:42.349887Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-28T04:32:44.860483Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-28T04:32:44.860835Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-28T04:32:44.861235Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-28T04:32:45.492109Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-28T04:32:45.501153Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-28T04:32:45.502944Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-28T04:32:45.505358Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-28T04:32:45.591405Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 257242534
+2022-01-28T04:32:45.614077Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-28T04:32:45.988428Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-28T04:32:47.012763Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220128  0:32:47
+2022-01-28T04:32:47.092238Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-28T04:32:47.092694Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-28T04:32:47.121299Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-28T04:32:47.122548Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-28T04:32:47.177164Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-28T04:32:47.177578Z 0 [Note] IPv6 is available.
+2022-01-28T04:32:47.177770Z 0 [Note]   - '::' resolves to '::';
+2022-01-28T04:32:47.178008Z 0 [Note] Server socket created on IP: '::'.
+2022-01-28T04:32:48.063442Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-28T04:32:48.063884Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-28T06:26:31.487124Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:26:31.487127Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:26:31.487124Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:26:31.487149Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:26:31.487154Z 9 [Note] Aborted connection 9 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:26:31.487170Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:26:31.530596Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error writing communication packets)
+2022-01-28T06:26:31.778374Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:26:31.778374Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:27:00.095480Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-28T06:27:00.095744Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 10432 ...
+2022-01-28T06:27:00.098965Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-28T06:27:00.099294Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-28T06:27:00.099492Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-28T06:27:00.099770Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-28T06:27:00.100191Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-28T06:27:00.100462Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-28T06:27:00.101792Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-28T06:27:00.106382Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-28T06:27:00.212104Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-28T06:27:00.231098Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 259164452
+2022-01-28T06:27:00.232181Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 259164534
+2022-01-28T06:27:00.372205Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-28T06:27:00.373441Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-28T06:27:02.096509Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-28T06:27:02.096842Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-28T06:27:02.097221Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-28T06:27:02.397037Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-28T06:27:02.402933Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-28T06:27:02.404672Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-28T06:27:02.406627Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-28T06:27:02.585907Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 259164534
+2022-01-28T06:27:02.588073Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-28T06:27:02.656043Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-28T06:27:02.929722Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-28T06:27:02.930253Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-28T06:27:02.931422Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-28T06:27:02.931743Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-28T06:27:02.932889Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-28T06:27:02.933277Z 0 [Note] IPv6 is available.
+2022-01-28T06:27:02.933506Z 0 [Note]   - '::' resolves to '::';
+2022-01-28T06:27:02.933741Z 0 [Note] Server socket created on IP: '::'.
+2022-01-28T06:27:03.374281Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220128  2:27:03
+2022-01-28T06:27:03.380401Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-28T06:27:03.380744Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-28T06:39:13.248816Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-28T06:39:13.249305Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 12780 ...
+2022-01-28T06:39:13.252697Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-28T06:39:13.253058Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-28T06:39:13.253255Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-28T06:39:13.253533Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-28T06:39:13.253951Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-28T06:39:13.254225Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-28T06:39:13.255536Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-28T06:39:13.260128Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-28T06:39:13.685580Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-28T06:39:13.705425Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 259164724
+2022-01-28T06:39:13.705783Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 259164733
+2022-01-28T06:39:13.706086Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-28T06:39:13.706333Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-28T06:39:14.700480Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-28T06:39:14.700808Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-28T06:39:14.701180Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-28T06:39:15.328762Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-28T06:39:15.330466Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-28T06:39:15.330869Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-28T06:39:15.331361Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-28T06:39:15.405253Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 259164733
+2022-01-28T06:39:15.406997Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-28T06:39:15.419277Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-28T06:39:15.857890Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-28T06:39:15.858760Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-28T06:39:15.860917Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-28T06:39:15.861529Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-28T06:39:15.863671Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-28T06:39:15.864277Z 0 [Note] IPv6 is available.
+2022-01-28T06:39:15.864602Z 0 [Note]   - '::' resolves to '::';
+2022-01-28T06:39:15.865019Z 0 [Note] Server socket created on IP: '::'.
+2022-01-28T06:39:16.105348Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220128  2:39:16
+2022-01-28T06:39:16.111494Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-28T06:39:16.111836Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-28T06:45:49.269302Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:45:49.269359Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:45:49.269378Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:45:49.269383Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:45:49.269384Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:45:49.269398Z 9 [Note] Aborted connection 9 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:45:49.269404Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:47:13.826369Z 12 [Note] Aborted connection 12 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:47:13.826371Z 13 [Note] Aborted connection 13 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:47:13.826383Z 14 [Note] Aborted connection 14 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:47:13.826392Z 15 [Note] Aborted connection 15 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:47:13.826404Z 16 [Note] Aborted connection 16 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:47:13.826413Z 17 [Note] Aborted connection 17 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:47:13.826430Z 18 [Note] Aborted connection 18 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:51:55.675425Z 20 [Note] Aborted connection 20 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:51:55.675425Z 21 [Note] Aborted connection 21 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:51:55.675425Z 22 [Note] Aborted connection 22 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:51:55.675436Z 23 [Note] Aborted connection 23 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:51:55.675493Z 25 [Note] Aborted connection 25 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:51:55.675499Z 24 [Note] Aborted connection 24 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:51:55.675502Z 26 [Note] Aborted connection 26 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:58:32.741699Z 27 [Note] Aborted connection 27 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:58:32.741703Z 29 [Note] Aborted connection 29 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:58:32.741709Z 28 [Note] Aborted connection 28 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:58:32.741721Z 30 [Note] Aborted connection 30 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:58:32.741766Z 32 [Note] Aborted connection 32 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:58:32.741776Z 31 [Note] Aborted connection 31 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T06:58:32.741782Z 33 [Note] Aborted connection 33 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:16:00.175647Z 36 [Note] Aborted connection 36 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:16:00.175647Z 34 [Note] Aborted connection 34 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:16:00.175647Z 35 [Note] Aborted connection 35 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:16:00.175647Z 37 [Note] Aborted connection 37 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:16:00.175666Z 38 [Note] Aborted connection 38 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:16:00.175717Z 39 [Note] Aborted connection 39 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:16:00.175732Z 40 [Note] Aborted connection 40 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:25:12.261567Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:25:12.261567Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:32:00.203838Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-28T07:32:00.204269Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 8616 ...
+2022-01-28T07:32:00.208554Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-28T07:32:00.208943Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-28T07:32:00.209141Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-28T07:32:00.209420Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-28T07:32:00.209849Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-28T07:32:00.210123Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-28T07:32:00.211499Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-28T07:32:00.216086Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-28T07:32:00.650374Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-28T07:32:00.671624Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 259906172
+2022-01-28T07:32:00.672033Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 259906181
+2022-01-28T07:32:00.672342Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-28T07:32:00.672580Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-28T07:32:02.192227Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-28T07:32:02.192611Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-28T07:32:02.192997Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-28T07:32:03.005257Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-28T07:32:03.006564Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-28T07:32:03.006908Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-28T07:32:03.007326Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-28T07:32:03.088988Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 259906181
+2022-01-28T07:32:03.089630Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-28T07:32:03.197179Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-28T07:32:03.477580Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-28T07:32:03.478042Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-28T07:32:03.479397Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-28T07:32:03.479834Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-28T07:32:03.481597Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-28T07:32:03.482248Z 0 [Note] IPv6 is available.
+2022-01-28T07:32:03.482583Z 0 [Note]   - '::' resolves to '::';
+2022-01-28T07:32:03.482972Z 0 [Note] Server socket created on IP: '::'.
+2022-01-28T07:32:03.900656Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-28T07:32:03.901058Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-28T07:32:03.957758Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220128  3:32:03
+2022-01-28T07:32:29.699932Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:32:29.699932Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:32:29.699944Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:32:29.699949Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:32:29.699963Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:32:29.699965Z 9 [Note] Aborted connection 9 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:32:29.700005Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:32:31.122940Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:32:31.122940Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:34:50.861013Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-28T07:34:50.861260Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 8300 ...
+2022-01-28T07:34:50.864607Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-28T07:34:50.864978Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-28T07:34:50.865177Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-28T07:34:50.865492Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-28T07:34:50.865889Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-28T07:34:50.866145Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-28T07:34:50.867714Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-28T07:34:50.872430Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-28T07:34:50.893369Z 0 [ERROR] InnoDB: The innodb_system data file 'ibdata1' must be writable
+2022-01-28T07:34:50.893864Z 0 [ERROR] InnoDB: The innodb_system data file 'ibdata1' must be writable
+2022-01-28T07:34:50.894257Z 0 [ERROR] InnoDB: Plugin initialization aborted with error Generic error
+2022-01-28T07:34:51.114887Z 0 [ERROR] Plugin 'InnoDB' init function returned error.
+2022-01-28T07:34:51.115227Z 0 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2022-01-28T07:34:51.115604Z 0 [ERROR] Failed to initialize builtin plugins.
+2022-01-28T07:34:51.116056Z 0 [ERROR] Aborting
+
+2022-01-28T07:34:51.116254Z 0 [Note] Binlog end
+2022-01-28T07:34:51.116448Z 0 [Note] Shutting down plugin 'CSV'
+2022-01-28T07:34:51.520928Z 0 [Note] MySQLServer\bin\mysqld: Shutdown complete
+
+2022-01-28T07:35:08.809923Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-28T07:35:08.810185Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 7964 ...
+2022-01-28T07:35:08.813843Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-28T07:35:08.814199Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-28T07:35:08.814403Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-28T07:35:08.814692Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-28T07:35:08.815127Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-28T07:35:08.815407Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-28T07:35:08.816830Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-28T07:35:08.821417Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-28T07:35:08.929733Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-28T07:35:08.950801Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 259911438
+2022-01-28T07:35:08.951153Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 259911447
+2022-01-28T07:35:08.951447Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-28T07:35:08.951681Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-28T07:35:10.160865Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-28T07:35:10.161301Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-28T07:35:10.161809Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-28T07:35:20.218116Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-28T07:35:20.218393Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 11036 ...
+2022-01-28T07:35:20.221875Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-28T07:35:20.222216Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-28T07:35:20.222421Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-28T07:35:20.222705Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-28T07:35:20.223139Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-28T07:35:20.223420Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-28T07:35:20.224796Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-28T07:35:20.229194Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-28T07:35:20.331746Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-28T07:35:20.355100Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 259911438
+2022-01-28T07:35:20.355461Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 259911447
+2022-01-28T07:35:20.355761Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-28T07:35:20.355998Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-28T07:35:21.594738Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-28T07:35:21.595065Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-28T07:35:21.595433Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-28T07:35:22.386605Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-28T07:35:22.387916Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-28T07:35:22.388302Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-28T07:35:22.388845Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-28T07:35:22.486294Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 259911447
+2022-01-28T07:35:22.486883Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-28T07:35:22.593261Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-28T07:35:22.840353Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-28T07:35:22.840809Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-28T07:35:22.841936Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-28T07:35:22.842256Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-28T07:35:22.843472Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-28T07:35:22.843893Z 0 [Note] IPv6 is available.
+2022-01-28T07:35:22.844111Z 0 [Note]   - '::' resolves to '::';
+2022-01-28T07:35:22.844388Z 0 [Note] Server socket created on IP: '::'.
+2022-01-28T07:35:23.200696Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-28T07:35:23.205331Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-28T07:35:23.230686Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220128  3:35:23
+2022-01-28T07:37:20.333607Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:37:20.333608Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:37:20.333616Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:37:20.333646Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:37:20.333646Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:37:20.333698Z 9 [Note] Aborted connection 9 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:37:20.333701Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:37:21.897434Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:37:21.897434Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:42:10.078039Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-28T07:42:10.078339Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 6352 ...
+2022-01-28T07:42:10.082142Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-28T07:42:10.082483Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-28T07:42:10.082681Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-28T07:42:10.082959Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-28T07:42:10.083383Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-28T07:42:10.083656Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-28T07:42:10.084989Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-28T07:42:10.089400Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-28T07:42:10.209447Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-28T07:42:10.226609Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 260124313
+2022-01-28T07:42:10.226991Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 260124322
+2022-01-28T07:42:10.227360Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-28T07:42:10.227618Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-28T07:42:11.542172Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-28T07:42:11.542533Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-28T07:42:11.542935Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-28T07:42:12.586625Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-28T07:42:12.587855Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-28T07:42:12.588199Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-28T07:42:12.588620Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-28T07:42:12.696734Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 260124322
+2022-01-28T07:42:12.697239Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-28T07:42:12.780344Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-28T07:42:13.073202Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-28T07:42:13.073685Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-28T07:42:13.074859Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-28T07:42:13.075178Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-28T07:42:13.076453Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-28T07:42:13.076858Z 0 [Note] IPv6 is available.
+2022-01-28T07:42:13.077053Z 0 [Note]   - '::' resolves to '::';
+2022-01-28T07:42:13.077293Z 0 [Note] Server socket created on IP: '::'.
+2022-01-28T07:42:13.503947Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-28T07:42:13.504307Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-28T07:42:13.607358Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220128  3:42:13
+2022-01-28T07:43:38.591818Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:43:38.591819Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:43:38.591819Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:43:38.591826Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:43:38.591864Z 9 [Note] Aborted connection 9 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:43:38.591882Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:43:38.591884Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:43:39.262656Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T07:43:39.262660Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:02:13.375108Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-28T08:02:13.375470Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 12968 ...
+2022-01-28T08:02:13.379176Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-28T08:02:13.379523Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-28T08:02:13.379722Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-28T08:02:13.380228Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-28T08:02:13.380894Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-28T08:02:13.381230Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-28T08:02:13.383043Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-28T08:02:13.388200Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-28T08:02:13.511197Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-28T08:02:13.535732Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 280041433
+2022-01-28T08:02:13.536085Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 280041442
+2022-01-28T08:02:13.536387Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-28T08:02:13.536628Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-28T08:02:14.855442Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-28T08:02:14.855775Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-28T08:02:14.856156Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-28T08:02:15.300004Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-28T08:02:15.301251Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-28T08:02:15.301590Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-28T08:02:15.301995Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-28T08:02:15.399547Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 280041442
+2022-01-28T08:02:15.400518Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-28T08:02:15.400580Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-28T08:02:15.641684Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-28T08:02:15.642141Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-28T08:02:15.643242Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-28T08:02:15.643549Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-28T08:02:15.644685Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-28T08:02:15.645051Z 0 [Note] IPv6 is available.
+2022-01-28T08:02:15.645349Z 0 [Note]   - '::' resolves to '::';
+2022-01-28T08:02:15.645666Z 0 [Note] Server socket created on IP: '::'.
+2022-01-28T08:02:15.906671Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-28T08:02:15.907032Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-28T08:02:15.922183Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220128  4:02:15
+2022-01-28T08:05:14.503636Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:05:14.503640Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:05:14.503659Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:05:14.503664Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:05:14.503684Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:05:14.503698Z 9 [Note] Aborted connection 9 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:05:14.503725Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:05:15.727221Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:05:15.727262Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:06:31.918922Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-28T08:06:31.919195Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 11788 ...
+2022-01-28T08:06:31.922841Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-28T08:06:31.923312Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-28T08:06:31.923524Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-28T08:06:31.923801Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-28T08:06:31.924236Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-28T08:06:31.924520Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-28T08:06:31.925929Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-28T08:06:31.932542Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-28T08:06:32.460180Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-28T08:06:32.543259Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 280284141
+2022-01-28T08:06:32.543626Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 280284248
+2022-01-28T08:06:32.588445Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-28T08:06:32.588739Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-28T08:06:34.303211Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-28T08:06:34.303546Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-28T08:06:34.303923Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-28T08:06:35.280622Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-28T08:06:35.281867Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-28T08:06:35.282211Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-28T08:06:35.282624Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-28T08:06:35.377710Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 280284248
+2022-01-28T08:06:35.385984Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-28T08:06:35.386163Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-28T08:06:35.810797Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-28T08:06:35.811248Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-28T08:06:35.812357Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-28T08:06:35.812659Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-28T08:06:35.813803Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-28T08:06:35.814154Z 0 [Note] IPv6 is available.
+2022-01-28T08:06:35.814341Z 0 [Note]   - '::' resolves to '::';
+2022-01-28T08:06:35.814579Z 0 [Note] Server socket created on IP: '::'.
+2022-01-28T08:06:36.382453Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-28T08:06:36.382817Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-28T08:06:36.412829Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220128  4:06:36
+2022-01-28T08:09:36.338478Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:09:36.338488Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:09:36.338498Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:09:36.338521Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:09:36.338521Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:09:36.338539Z 9 [Note] Aborted connection 9 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:09:36.338563Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:09:38.663466Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-28T08:09:38.663473Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:06:51.843937Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-30T03:06:51.914659Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 8208 ...
+2022-01-30T03:06:52.332081Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-30T03:06:52.332519Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-30T03:06:52.332742Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-30T03:06:52.333042Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-30T03:06:52.348974Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-30T03:06:52.370116Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-30T03:06:52.387584Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-30T03:06:52.400081Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-30T03:06:52.544772Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-30T03:06:52.565675Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 280417399
+2022-01-30T03:06:52.566028Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 280417408
+2022-01-30T03:06:52.578236Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-30T03:06:52.578545Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-30T03:06:55.643746Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-30T03:06:55.644071Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-30T03:06:55.644507Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-30T03:06:56.375198Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-30T03:06:56.376709Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-30T03:06:56.377056Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-30T03:06:56.377475Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-30T03:06:56.438317Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-30T03:06:56.501609Z 0 [Note] InnoDB: page_cleaner: 1000ms intended loop took 4100ms. The settings might not be optimal. (flushed=0 and evicted=0, during the time.)
+2022-01-30T03:06:56.518918Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 280417408
+2022-01-30T03:06:56.575115Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-30T03:06:57.026902Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-30T03:06:58.883228Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220129 23:06:58
+2022-01-30T03:06:59.169834Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-30T03:06:59.181664Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-30T03:06:59.424237Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-30T03:06:59.454947Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-30T03:06:59.474806Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-30T03:06:59.475272Z 0 [Note] IPv6 is available.
+2022-01-30T03:06:59.475492Z 0 [Note]   - '::' resolves to '::';
+2022-01-30T03:06:59.475765Z 0 [Note] Server socket created on IP: '::'.
+2022-01-30T03:07:00.810367Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-30T03:07:00.810864Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-30T03:08:25.584973Z 4 [Note] Aborted connection 4 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:08:25.584973Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:08:25.584975Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:08:25.584975Z 5 [Note] Aborted connection 5 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:08:25.584981Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:08:25.585019Z 7 [Note] Aborted connection 7 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:08:25.585028Z 8 [Note] Aborted connection 8 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:08:27.545760Z 9 [Note] Aborted connection 9 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:08:27.545775Z 10 [Note] Aborted connection 10 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:10:46.044162Z 13 [Note] Aborted connection 13 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:10:46.044163Z 17 [Note] Aborted connection 17 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:10:46.044162Z 14 [Note] Aborted connection 14 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:10:46.044180Z 15 [Note] Aborted connection 15 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:10:46.044193Z 16 [Note] Aborted connection 16 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:10:46.044194Z 18 [Note] Aborted connection 18 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:10:46.044209Z 19 [Note] Aborted connection 19 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:10:47.541135Z 11 [Note] Aborted connection 11 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:10:47.541138Z 12 [Note] Aborted connection 12 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:17:49.180314Z 24 [Note] Aborted connection 24 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:17:49.180314Z 23 [Note] Aborted connection 23 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:17:49.180314Z 25 [Note] Aborted connection 25 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:17:49.180329Z 27 [Note] Aborted connection 27 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:17:49.180346Z 26 [Note] Aborted connection 26 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:17:49.180346Z 28 [Note] Aborted connection 28 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:17:49.180353Z 29 [Note] Aborted connection 29 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:17:50.823713Z 21 [Note] Aborted connection 21 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:17:50.823713Z 22 [Note] Aborted connection 22 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:41:16.863219Z 32 [Note] Aborted connection 32 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:41:16.863219Z 33 [Note] Aborted connection 33 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:41:16.863219Z 34 [Note] Aborted connection 34 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:41:16.863224Z 35 [Note] Aborted connection 35 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:41:16.863238Z 36 [Note] Aborted connection 36 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:41:16.863282Z 37 [Note] Aborted connection 37 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:41:16.863299Z 38 [Note] Aborted connection 38 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:41:18.491080Z 30 [Note] Aborted connection 30 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:41:18.491085Z 31 [Note] Aborted connection 31 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:55:33.942082Z 41 [Note] Aborted connection 41 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:55:33.942085Z 44 [Note] Aborted connection 44 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:55:33.942101Z 45 [Note] Aborted connection 45 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:55:33.942115Z 42 [Note] Aborted connection 42 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:55:33.942122Z 43 [Note] Aborted connection 43 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:55:33.942142Z 46 [Note] Aborted connection 46 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:55:33.942185Z 47 [Note] Aborted connection 47 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:57:41.519876Z 50 [Note] Aborted connection 50 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:57:41.519876Z 48 [Note] Aborted connection 48 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:57:41.519876Z 49 [Note] Aborted connection 49 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:57:41.519879Z 51 [Note] Aborted connection 51 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:57:41.519894Z 52 [Note] Aborted connection 52 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:57:41.519927Z 54 [Note] Aborted connection 54 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:57:41.519942Z 53 [Note] Aborted connection 53 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:57:43.349707Z 40 [Note] Aborted connection 40 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-30T03:57:43.349724Z 39 [Note] Aborted connection 39 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T00:49:07.388790Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-31T00:49:07.461522Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 1272 ...
+2022-01-31T00:49:07.877174Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-31T00:49:07.877525Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-31T00:49:07.877720Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-31T00:49:07.877995Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-31T00:49:07.894463Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-31T00:49:07.918440Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-31T00:49:07.943539Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-31T00:49:07.968824Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-31T00:49:08.101457Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-31T00:49:08.130451Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 281039441
+2022-01-31T00:49:08.131988Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 281041400
+2022-01-31T00:49:08.211774Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-31T00:49:08.212400Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-31T00:49:09.301522Z 0 [Note] InnoDB: Starting an apply batch of log records to the database...
+InnoDB: Progress in percent: 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 
+2022-01-31T00:49:09.809220Z 0 [Note] InnoDB: Apply batch completed
+2022-01-31T00:49:12.365114Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-31T00:49:12.366609Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-31T00:49:12.368458Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-31T00:49:13.029452Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-31T00:49:13.035036Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-31T00:49:13.035369Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-31T00:49:13.035820Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-31T00:49:13.093564Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-31T00:49:13.154825Z 0 [Note] InnoDB: page_cleaner: 1000ms intended loop took 5167ms. The settings might not be optimal. (flushed=0 and evicted=0, during the time.)
+2022-01-31T00:49:13.171029Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 281041400
+2022-01-31T00:49:13.506631Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-31T00:49:13.869649Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-31T00:49:15.803695Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220130 20:49:15
+2022-01-31T00:49:16.148210Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-31T00:49:16.150368Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-31T00:49:16.531654Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-31T00:49:16.598290Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-31T00:49:16.620621Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-31T00:49:16.622143Z 0 [Note] IPv6 is available.
+2022-01-31T00:49:16.622326Z 0 [Note]   - '::' resolves to '::';
+2022-01-31T00:49:16.622555Z 0 [Note] Server socket created on IP: '::'.
+2022-01-31T00:49:17.985972Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-31T00:49:17.986360Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-31T01:26:00.233491Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:26:00.233493Z 5 [Note] Aborted connection 5 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:26:00.233562Z 4 [Note] Aborted connection 4 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:26:00.233568Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:26:00.233588Z 7 [Note] Aborted connection 7 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:26:00.233597Z 8 [Note] Aborted connection 8 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:26:00.283509Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error writing communication packets)
+2022-01-31T01:26:01.774950Z 10 [Note] Aborted connection 10 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:26:01.775063Z 9 [Note] Aborted connection 9 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:32:02.672143Z 13 [Note] Aborted connection 13 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:32:02.672155Z 16 [Note] Aborted connection 16 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:32:02.672155Z 15 [Note] Aborted connection 15 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:32:02.672155Z 14 [Note] Aborted connection 14 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:32:02.672161Z 17 [Note] Aborted connection 17 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:32:02.672181Z 18 [Note] Aborted connection 18 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:32:02.672200Z 19 [Note] Aborted connection 19 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:32:04.198666Z 11 [Note] Aborted connection 11 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:32:04.198666Z 12 [Note] Aborted connection 12 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:38:31.007729Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-31T01:38:31.007982Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 388 ...
+2022-01-31T01:38:31.011500Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-31T01:38:31.011944Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-31T01:38:31.012313Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-31T01:38:31.012752Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-31T01:38:31.013209Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-31T01:38:31.013485Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-31T01:38:31.014854Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-31T01:38:31.019303Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-31T01:38:31.513757Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-31T01:38:31.538232Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 282075435
+2022-01-31T01:38:31.539038Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 282075444
+2022-01-31T01:38:31.539797Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-31T01:38:31.540426Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-31T01:38:33.023182Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-31T01:38:33.023733Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-31T01:38:33.024166Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-31T01:38:33.768084Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-31T01:38:33.769484Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-31T01:38:33.769872Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-31T01:38:33.770363Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-31T01:38:33.845062Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 282075444
+2022-01-31T01:38:33.847474Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-31T01:38:33.850158Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-31T01:38:34.289342Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-31T01:38:34.289807Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-31T01:38:34.290969Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-31T01:38:34.291309Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-31T01:38:34.292610Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-31T01:38:34.293002Z 0 [Note] IPv6 is available.
+2022-01-31T01:38:34.293219Z 0 [Note]   - '::' resolves to '::';
+2022-01-31T01:38:34.293484Z 0 [Note] Server socket created on IP: '::'.
+2022-01-31T01:38:34.868108Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-31T01:38:34.868456Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-31T01:38:34.899645Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220130 21:38:34
+2022-01-31T01:41:52.607987Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:41:52.607987Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:41:52.608055Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:41:52.608071Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:41:52.608087Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:41:52.608098Z 9 [Note] Aborted connection 9 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:41:52.608114Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:41:54.401856Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:41:54.401861Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:45:12.178462Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-31T01:45:12.178817Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 10076 ...
+2022-01-31T01:45:12.543964Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-31T01:45:12.544406Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-31T01:45:12.544679Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-31T01:45:12.545063Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-31T01:45:12.545636Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-31T01:45:12.546013Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-31T01:45:12.547814Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-31T01:45:12.552294Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-31T01:45:12.625443Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-31T01:45:12.642708Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 282268808
+2022-01-31T01:45:12.643046Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 282268817
+2022-01-31T01:45:12.643409Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-31T01:45:12.643638Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-31T01:45:13.991683Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-31T01:45:13.992045Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-31T01:45:13.992466Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-31T01:45:14.681145Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-31T01:45:14.682819Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-31T01:45:14.683236Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-31T01:45:14.683733Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-31T01:45:14.757950Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 282268817
+2022-01-31T01:45:14.758844Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-31T01:45:14.758871Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-31T01:45:15.144031Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-31T01:45:15.144462Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-31T01:45:15.145532Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-31T01:45:15.145864Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-31T01:45:15.147276Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-31T01:45:15.147701Z 0 [Note] IPv6 is available.
+2022-01-31T01:45:15.147885Z 0 [Note]   - '::' resolves to '::';
+2022-01-31T01:45:15.148110Z 0 [Note] Server socket created on IP: '::'.
+2022-01-31T01:45:15.530314Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-31T01:45:15.530655Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-31T01:45:15.535450Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220130 21:45:15
+2022-01-31T01:47:55.716609Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:47:55.716609Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:47:55.716624Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:47:55.716626Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:47:55.716675Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:47:55.716680Z 9 [Note] Aborted connection 9 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:47:55.716690Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:47:57.268677Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:47:57.268677Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:49:17.286768Z 13 [Note] Aborted connection 13 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:49:17.286770Z 16 [Note] Aborted connection 16 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:49:17.286768Z 15 [Note] Aborted connection 15 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:49:17.286769Z 14 [Note] Aborted connection 14 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:49:17.286783Z 17 [Note] Aborted connection 17 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:49:17.286793Z 18 [Note] Aborted connection 18 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:49:17.286806Z 19 [Note] Aborted connection 19 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:49:18.620518Z 12 [Note] Aborted connection 12 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:49:18.620666Z 11 [Note] Aborted connection 11 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T01:49:36.338394Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-31T01:49:36.338768Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 10716 ...
+2022-01-31T01:49:36.342571Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-31T01:49:36.342927Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-31T01:49:36.343123Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-31T01:49:36.343399Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-31T01:49:36.343879Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-31T01:49:36.344151Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-31T01:49:36.345578Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-31T01:49:36.350229Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-31T01:49:36.831184Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-31T01:49:36.850681Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 282435024
+2022-01-31T01:49:36.851161Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 282437261
+2022-01-31T01:49:36.893051Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-31T01:49:36.893343Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-31T01:49:37.326924Z 0 [Note] InnoDB: Starting an apply batch of log records to the database...
+InnoDB: Progress in percent: 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 
+2022-01-31T01:49:37.837117Z 0 [Note] InnoDB: Apply batch completed
+2022-01-31T01:49:38.496905Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-31T01:49:38.497299Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-31T01:49:38.497802Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-31T01:49:39.218902Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-31T01:49:39.220277Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-31T01:49:39.220592Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-31T01:49:39.221076Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-31T01:49:39.316213Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 282437261
+2022-01-31T01:49:39.316793Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-31T01:49:39.316823Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-31T01:49:39.983207Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-31T01:49:39.983652Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-31T01:49:39.984749Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-31T01:49:39.985055Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-31T01:49:39.986198Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-31T01:49:39.986551Z 0 [Note] IPv6 is available.
+2022-01-31T01:49:39.986738Z 0 [Note]   - '::' resolves to '::';
+2022-01-31T01:49:39.986972Z 0 [Note] Server socket created on IP: '::'.
+2022-01-31T01:49:40.458628Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-31T01:49:40.459020Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-31T01:49:40.561981Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220130 21:49:40
+2022-01-31T02:00:38.876072Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:00:38.876084Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:00:39.131949Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:00:39.131961Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:00:39.131981Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:00:39.132032Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:00:39.132039Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:00:39.132052Z 9 [Note] Aborted connection 9 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:00:39.132070Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:01:16.464098Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-31T02:01:16.464440Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 6040 ...
+2022-01-31T02:01:16.469157Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-31T02:01:16.469643Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-31T02:01:16.469924Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-31T02:01:16.470334Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-31T02:01:16.470948Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-31T02:01:16.471341Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-31T02:01:16.473220Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-31T02:01:16.480919Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-31T02:01:16.573968Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-31T02:01:16.599744Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 282730633
+2022-01-31T02:01:16.600123Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 282732292
+2022-01-31T02:01:16.647052Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-31T02:01:16.647341Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-31T02:01:17.192722Z 0 [Note] InnoDB: Starting an apply batch of log records to the database...
+InnoDB: Progress in percent: 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 
+2022-01-31T02:01:17.708103Z 0 [Note] InnoDB: Apply batch completed
+2022-01-31T02:01:18.341964Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-31T02:01:18.342847Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-31T02:01:18.343930Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-01-31T02:01:19.029207Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-01-31T02:01:19.032439Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-01-31T02:01:19.032775Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-01-31T02:01:19.033250Z 0 [Note] InnoDB: Waiting for purge to start
+2022-01-31T02:01:19.105867Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 282732292
+2022-01-31T02:01:19.106556Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-01-31T02:01:19.110855Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-01-31T02:01:19.617553Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-01-31T02:01:19.618272Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-01-31T02:01:19.619333Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-01-31T02:01:19.619626Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-01-31T02:01:19.620791Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-01-31T02:01:19.621184Z 0 [Note] IPv6 is available.
+2022-01-31T02:01:19.621368Z 0 [Note]   - '::' resolves to '::';
+2022-01-31T02:01:19.621597Z 0 [Note] Server socket created on IP: '::'.
+2022-01-31T02:01:19.951277Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-01-31T02:01:19.951627Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-01-31T02:01:19.983220Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220130 22:01:19
+2022-01-31T02:02:46.189494Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:02:46.189494Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:02:46.189494Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:02:46.189494Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:02:46.189517Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:02:46.189578Z 9 [Note] Aborted connection 9 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:02:46.189595Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:02:47.379287Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:02:47.379327Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-01-31T02:33:27.600951Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-01-31T02:33:27.601247Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 7592 ...
+2022-01-31T02:33:27.604848Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-01-31T02:33:27.605196Z 0 [Note] InnoDB: Uses event mutexes
+2022-01-31T02:33:27.605395Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-01-31T02:33:27.605670Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-01-31T02:33:27.606102Z 0 [Note] InnoDB: Number of pools: 1
+2022-01-31T02:33:27.606373Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-01-31T02:33:27.607685Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-01-31T02:33:27.612317Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-01-31T02:33:27.715891Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-01-31T02:33:27.730210Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 282802155
+2022-01-31T02:33:27.730777Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 282802164
+2022-01-31T02:33:27.731285Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-01-31T02:33:27.731684Z 0 [Note] InnoDB: Starting crash recovery.
+2022-01-31T02:33:28.970480Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-01-31T02:33:28.970957Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-01-31T02:33:28.971514Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-02-01T09:15:29.323493Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-02-01T09:15:29.358231Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 2964 ...
+2022-02-01T09:15:29.759749Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-02-01T09:15:29.761269Z 0 [Note] InnoDB: Uses event mutexes
+2022-02-01T09:15:29.762256Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-02-01T09:15:29.763647Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-02-01T09:15:29.772412Z 0 [Note] InnoDB: Number of pools: 1
+2022-02-01T09:15:29.783599Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-02-01T09:15:29.799618Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-02-01T09:15:29.806365Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-02-01T09:15:29.916381Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-02-01T09:15:29.965688Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 282802155
+2022-02-01T09:15:29.966531Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 282802164
+2022-02-01T09:15:29.972285Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-02-01T09:15:29.973419Z 0 [Note] InnoDB: Starting crash recovery.
+2022-02-01T09:15:32.512426Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-02-01T09:15:32.513734Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-02-01T09:15:32.515359Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-02-01T09:15:33.275572Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-02-01T09:15:33.281022Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-02-01T09:15:33.281358Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-02-01T09:15:33.281861Z 0 [Note] InnoDB: Waiting for purge to start
+2022-02-01T09:15:33.339757Z 0 [Note] InnoDB: Waiting for purge to start
+2022-02-01T09:15:33.416126Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 282802164
+2022-02-01T09:15:33.553809Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-02-01T09:15:33.839514Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-02-01T09:15:35.332748Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220201  5:15:35
+2022-02-01T09:15:35.372321Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-02-01T09:15:35.374334Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-02-01T09:15:35.411583Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-02-01T09:15:35.413074Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-02-01T09:15:35.471141Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-02-01T09:15:35.473010Z 0 [Note] IPv6 is available.
+2022-02-01T09:15:35.473255Z 0 [Note]   - '::' resolves to '::';
+2022-02-01T09:15:35.473565Z 0 [Note] Server socket created on IP: '::'.
+2022-02-01T09:15:36.185294Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-02-01T09:15:36.185855Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-02-01T10:07:06.684079Z 6 [Note] Aborted connection 6 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T10:08:55.666942Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-02-01T10:08:55.667231Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 12184 ...
+2022-02-01T10:08:55.670678Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-02-01T10:08:55.671040Z 0 [Note] InnoDB: Uses event mutexes
+2022-02-01T10:08:55.671239Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-02-01T10:08:55.671519Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-02-01T10:08:55.671937Z 0 [Note] InnoDB: Number of pools: 1
+2022-02-01T10:08:55.672211Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-02-01T10:08:55.673536Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-02-01T10:08:55.678050Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-02-01T10:08:56.122407Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-02-01T10:08:56.146911Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 282802199
+2022-02-01T10:08:56.147254Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 282802208
+2022-02-01T10:08:56.147537Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-02-01T10:08:56.147761Z 0 [Note] InnoDB: Starting crash recovery.
+2022-02-01T10:08:57.097897Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-02-01T10:08:57.098240Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-02-01T10:08:57.098639Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-02-01T10:08:57.756566Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-02-01T10:08:57.759759Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-02-01T10:08:57.760972Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-02-01T10:08:57.762315Z 0 [Note] InnoDB: Waiting for purge to start
+2022-02-01T10:08:57.853064Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 282802208
+2022-02-01T10:08:57.853970Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-02-01T10:08:57.865515Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-02-01T10:08:58.276505Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-02-01T10:08:58.277023Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-02-01T10:08:58.278180Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-02-01T10:08:58.278468Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-02-01T10:08:58.279563Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-02-01T10:08:58.279900Z 0 [Note] IPv6 is available.
+2022-02-01T10:08:58.280080Z 0 [Note]   - '::' resolves to '::';
+2022-02-01T10:08:58.280317Z 0 [Note] Server socket created on IP: '::'.
+2022-02-01T10:08:58.527363Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-02-01T10:08:58.527709Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-02-01T10:08:58.562495Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220201  6:08:58
+2022-02-01T20:52:56.198695Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-02-01T20:52:56.198990Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 6940 ...
+2022-02-01T20:52:56.202309Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-02-01T20:52:56.202632Z 0 [Note] InnoDB: Uses event mutexes
+2022-02-01T20:52:56.202824Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-02-01T20:52:56.203091Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-02-01T20:52:56.203522Z 0 [Note] InnoDB: Number of pools: 1
+2022-02-01T20:52:56.203793Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-02-01T20:52:56.205099Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-02-01T20:52:56.209660Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-02-01T20:52:56.301051Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-02-01T20:52:56.325143Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 282802227
+2022-02-01T20:52:56.326203Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 282802236
+2022-02-01T20:52:56.327204Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-02-01T20:52:56.327997Z 0 [Note] InnoDB: Starting crash recovery.
+2022-02-01T20:52:57.231178Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-02-01T20:52:57.231515Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-02-01T20:52:57.231897Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-02-01T20:52:58.023495Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-02-01T20:52:58.024735Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-02-01T20:52:58.025054Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-02-01T20:52:58.025537Z 0 [Note] InnoDB: Waiting for purge to start
+2022-02-01T20:52:58.100410Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 282802236
+2022-02-01T20:52:58.101157Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-02-01T20:52:58.113210Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-02-01T20:52:58.763936Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-02-01T20:52:58.764425Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-02-01T20:52:58.765573Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-02-01T20:52:58.765861Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-02-01T20:52:58.767025Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-02-01T20:52:58.767359Z 0 [Note] IPv6 is available.
+2022-02-01T20:52:58.767602Z 0 [Note]   - '::' resolves to '::';
+2022-02-01T20:52:58.767810Z 0 [Note] Server socket created on IP: '::'.
+2022-02-01T20:52:59.018043Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220201 16:52:59
+2022-02-01T20:52:59.043720Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-02-01T20:52:59.044364Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-02-01T20:55:51.038325Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:55:51.038325Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:55:51.038325Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:55:51.038337Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:55:51.038401Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:55:51.038413Z 9 [Note] Aborted connection 9 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:55:51.038423Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:55:51.490187Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:55:51.490187Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:57:59.261383Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2022-02-01T20:57:59.261706Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 2512 ...
+2022-02-01T20:57:59.265185Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-02-01T20:57:59.265521Z 0 [Note] InnoDB: Uses event mutexes
+2022-02-01T20:57:59.265711Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2022-02-01T20:57:59.265977Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2022-02-01T20:57:59.266394Z 0 [Note] InnoDB: Number of pools: 1
+2022-02-01T20:57:59.266667Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-02-01T20:57:59.268091Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-02-01T20:57:59.272369Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-02-01T20:57:59.368904Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-02-01T20:57:59.392555Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 282914892
+2022-02-01T20:57:59.392910Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 282916734
+2022-02-01T20:57:59.420358Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-02-01T20:57:59.420696Z 0 [Note] InnoDB: Starting crash recovery.
+2022-02-01T20:58:00.252210Z 0 [Note] InnoDB: Starting an apply batch of log records to the database...
+InnoDB: Progress in percent: 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 
+2022-02-01T20:58:00.758847Z 0 [Note] InnoDB: Apply batch completed
+2022-02-01T20:58:01.509523Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-02-01T20:58:01.509891Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-02-01T20:58:01.510309Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-02-01T20:58:01.799374Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-02-01T20:58:01.801313Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-02-01T20:58:01.801869Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-02-01T20:58:01.802530Z 0 [Note] InnoDB: Waiting for purge to start
+2022-02-01T20:58:01.887436Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 282916734
+2022-02-01T20:58:01.888318Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-02-01T20:58:01.888483Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\TodoWoW New\Repacks\BlackEMU TrinityCore 3.3.5a Repack\MySQLServer\data\ib_buffer_pool
+2022-02-01T20:58:02.168077Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2022-02-01T20:58:02.168878Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2022-02-01T20:58:02.170870Z 0 [Warning] CA certificate ca.pem is self signed.
+2022-02-01T20:58:02.171443Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2022-02-01T20:58:02.173568Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-02-01T20:58:02.174247Z 0 [Note] IPv6 is available.
+2022-02-01T20:58:02.174605Z 0 [Note]   - '::' resolves to '::';
+2022-02-01T20:58:02.174874Z 0 [Note] Server socket created on IP: '::'.
+2022-02-01T20:58:02.430274Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-02-01T20:58:02.430631Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-02-01T20:58:02.450015Z 0 [Note] InnoDB: Buffer pool(s) load completed at 220201 16:58:02
+2022-02-01T20:58:56.025162Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:58:56.025162Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:58:56.025162Z 4 [Note] Aborted connection 4 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:58:56.025165Z 5 [Note] Aborted connection 5 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:58:56.025182Z 6 [Note] Aborted connection 6 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:58:56.025223Z 7 [Note] Aborted connection 7 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:58:56.025232Z 8 [Note] Aborted connection 8 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:58:59.078488Z 9 [Note] Aborted connection 9 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2022-02-01T20:58:59.078488Z 10 [Note] Aborted connection 10 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)

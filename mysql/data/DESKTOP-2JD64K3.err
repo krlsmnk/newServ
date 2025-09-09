@@ -1,0 +1,318 @@
+2021-08-07T16:05:39.260179Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2021-08-07T16:05:39.260675Z 0 [Note] mysql-5.7.30-winx64\bin\mysqld (mysqld 5.7.30) starting as process 5736 ...
+2021-08-07T16:05:39.272223Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2021-08-07T16:05:39.274300Z 0 [Note] InnoDB: Uses event mutexes
+2021-08-07T16:05:39.275469Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2021-08-07T16:05:39.277271Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2021-08-07T16:05:39.280711Z 0 [Note] InnoDB: Number of pools: 1
+2021-08-07T16:05:39.281531Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2021-08-07T16:05:39.285219Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2021-08-07T16:05:39.293567Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2021-08-07T16:05:39.334018Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2021-08-07T16:05:39.336972Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 2629935
+2021-08-07T16:05:39.337765Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 2629944
+2021-08-07T16:05:39.338557Z 0 [Note] InnoDB: Database was not shutdown normally!
+2021-08-07T16:05:39.339196Z 0 [Note] InnoDB: Starting crash recovery.
+2021-08-07T16:05:39.540500Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2021-08-07T16:05:39.541358Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2021-08-07T16:05:39.542490Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2021-08-07T16:05:39.600565Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2021-08-07T16:05:39.609035Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2021-08-07T16:05:39.610040Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2021-08-07T16:05:39.611210Z 0 [Note] InnoDB: Waiting for purge to start
+2021-08-07T16:05:39.674453Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 2629944
+2021-08-07T16:05:39.675733Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2021-08-07T16:05:39.675772Z 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Usuario\Desktop\BlackEMU Projects\mysql-5.7.30-winx64\data\ib_buffer_pool
+2021-08-07T16:05:39.688018Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2021-08-07T16:05:39.689225Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2021-08-07T16:05:39.692005Z 0 [Warning] CA certificate ca.pem is self signed.
+2021-08-07T16:05:39.692903Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2021-08-07T16:05:39.696196Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2021-08-07T16:05:39.697115Z 0 [Note] IPv6 is available.
+2021-08-07T16:05:39.697619Z 0 [Note]   - '::' resolves to '::';
+2021-08-07T16:05:39.698231Z 0 [Note] Server socket created on IP: '::'.
+2021-08-07T16:05:39.699730Z 0 [Note] InnoDB: Buffer pool(s) load completed at 210807 13:05:39
+2021-08-07T16:05:39.744203Z 0 [Note] Event Scheduler: Loaded 0 events
+2021-08-07T16:05:39.745054Z 0 [Note] mysql-5.7.30-winx64\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2021-08-07T16:12:07.377760Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-07T16:12:07.377792Z 4 [Note] Aborted connection 4 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-07T16:17:48.283659Z 15 [Note] Aborted connection 15 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-07T16:17:48.283674Z 16 [Note] Aborted connection 16 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-07T16:17:48.283758Z 14 [Note] Aborted connection 14 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-07T16:17:48.283793Z 17 [Note] Aborted connection 17 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-07T16:17:48.283812Z 18 [Note] Aborted connection 18 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-07T16:17:48.283889Z 19 [Note] Aborted connection 19 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-07T16:17:48.283945Z 20 [Note] Aborted connection 20 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-07T16:17:48.611710Z 12 [Note] Aborted connection 12 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-07T16:17:48.611878Z 13 [Note] Aborted connection 13 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-08T15:38:52.756961Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2021-08-08T15:38:52.759784Z 0 [Note] mysql-5.7.30-winx64\bin\mysqld (mysqld 5.7.30) starting as process 10004 ...
+2021-08-08T15:38:52.813355Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2021-08-08T15:38:52.814230Z 0 [Note] InnoDB: Uses event mutexes
+2021-08-08T15:38:52.814745Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2021-08-08T15:38:52.815498Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2021-08-08T15:38:52.821102Z 0 [Note] InnoDB: Number of pools: 1
+2021-08-08T15:38:52.826016Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2021-08-08T15:38:52.831641Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2021-08-08T15:38:52.840639Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2021-08-08T15:38:52.900479Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2021-08-08T15:38:52.904648Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 233965441
+2021-08-08T15:38:52.905500Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 233965450
+2021-08-08T15:38:52.906783Z 0 [Note] InnoDB: Database was not shutdown normally!
+2021-08-08T15:38:52.907499Z 0 [Note] InnoDB: Starting crash recovery.
+2021-08-08T15:38:54.523775Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2021-08-08T15:38:54.524599Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2021-08-08T15:38:54.525817Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2021-08-08T15:38:54.584344Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2021-08-08T15:38:54.594396Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2021-08-08T15:38:54.595378Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2021-08-08T15:38:54.596474Z 0 [Note] InnoDB: Waiting for purge to start
+2021-08-08T15:38:54.659879Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 233965450
+2021-08-08T15:38:54.661616Z 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Usuario\Desktop\BlackEMU Projects\mysql-5.7.30-winx64\data\ib_buffer_pool
+2021-08-08T15:38:54.663236Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2021-08-08T15:38:54.697710Z 0 [Note] InnoDB: Buffer pool(s) load completed at 210808 12:38:54
+2021-08-08T15:38:54.725287Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2021-08-08T15:38:54.726459Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2021-08-08T15:38:54.747340Z 0 [Warning] CA certificate ca.pem is self signed.
+2021-08-08T15:38:54.749324Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2021-08-08T15:38:54.761068Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2021-08-08T15:38:54.762074Z 0 [Note] IPv6 is available.
+2021-08-08T15:38:54.762548Z 0 [Note]   - '::' resolves to '::';
+2021-08-08T15:38:54.763127Z 0 [Note] Server socket created on IP: '::'.
+2021-08-08T15:38:55.781422Z 0 [Note] Event Scheduler: Loaded 0 events
+2021-08-08T15:38:55.782294Z 0 [Note] mysql-5.7.30-winx64\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2021-08-08T15:41:45.434830Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2021-08-08T15:41:45.435333Z 0 [Note] mysql-5.7.30-winx64\bin\mysqld (mysqld 5.7.30) starting as process 2716 ...
+2021-08-08T15:41:45.443815Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2021-08-08T15:41:45.444763Z 0 [Note] InnoDB: Uses event mutexes
+2021-08-08T15:41:45.445346Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2021-08-08T15:41:45.446427Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2021-08-08T15:41:45.447495Z 0 [Note] InnoDB: Number of pools: 1
+2021-08-08T15:41:45.448160Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2021-08-08T15:41:45.451894Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2021-08-08T15:41:45.460868Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2021-08-08T15:41:45.498993Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2021-08-08T15:41:45.502305Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 233965469
+2021-08-08T15:41:45.514797Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 233965478
+2021-08-08T15:41:45.515624Z 0 [Note] InnoDB: Database was not shutdown normally!
+2021-08-08T15:41:45.516279Z 0 [Note] InnoDB: Starting crash recovery.
+2021-08-08T15:41:45.993779Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2021-08-08T15:41:45.994599Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2021-08-08T15:41:45.995918Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2021-08-08T15:41:46.062126Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2021-08-08T15:41:46.071478Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2021-08-08T15:41:46.072505Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2021-08-08T15:41:46.073607Z 0 [Note] InnoDB: Waiting for purge to start
+2021-08-08T15:41:46.129594Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 233965478
+2021-08-08T15:41:46.131467Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2021-08-08T15:41:46.132385Z 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Usuario\Desktop\BlackEMU Projects\mysql-5.7.30-winx64\data\ib_buffer_pool
+2021-08-08T15:41:46.143972Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2021-08-08T15:41:46.145490Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2021-08-08T15:41:46.148816Z 0 [Warning] CA certificate ca.pem is self signed.
+2021-08-08T15:41:46.149812Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2021-08-08T15:41:46.157143Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2021-08-08T15:41:46.161229Z 0 [Note] InnoDB: Buffer pool(s) load completed at 210808 12:41:46
+2021-08-08T15:41:46.161548Z 0 [Note] IPv6 is available.
+2021-08-08T15:41:46.162416Z 0 [Note]   - '::' resolves to '::';
+2021-08-08T15:41:46.163136Z 0 [Note] Server socket created on IP: '::'.
+2021-08-08T15:41:46.242288Z 0 [Note] Event Scheduler: Loaded 0 events
+2021-08-08T15:41:46.243148Z 0 [Note] mysql-5.7.30-winx64\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2021-08-08T15:51:15.491576Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2021-08-08T15:51:15.492124Z 0 [Note] mysql-5.7.30-winx64\bin\mysqld (mysqld 5.7.30) starting as process 12492 ...
+2021-08-08T15:51:15.500974Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2021-08-08T15:51:15.501869Z 0 [Note] InnoDB: Uses event mutexes
+2021-08-08T15:51:15.502420Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2021-08-08T15:51:15.503182Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2021-08-08T15:51:15.504200Z 0 [Note] InnoDB: Number of pools: 1
+2021-08-08T15:51:15.504987Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2021-08-08T15:51:15.508696Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2021-08-08T15:51:15.517565Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2021-08-08T15:51:15.561842Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2021-08-08T15:51:15.564929Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 233965506
+2021-08-08T15:51:15.565722Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 233965515
+2021-08-08T15:51:15.566506Z 0 [Note] InnoDB: Database was not shutdown normally!
+2021-08-08T15:51:15.567129Z 0 [Note] InnoDB: Starting crash recovery.
+2021-08-08T15:51:17.149663Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2021-08-08T15:51:17.150527Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2021-08-08T15:51:17.151666Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2021-08-08T15:51:17.210376Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2021-08-08T15:51:17.219251Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2021-08-08T15:51:17.220274Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2021-08-08T15:51:17.221371Z 0 [Note] InnoDB: Waiting for purge to start
+2021-08-08T15:51:17.281594Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 233965515
+2021-08-08T15:51:17.283050Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2021-08-08T15:51:17.283098Z 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Usuario\Desktop\BlackEMU Projects\mysql-5.7.30-winx64\data\ib_buffer_pool
+2021-08-08T15:51:17.296580Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2021-08-08T15:51:17.297867Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2021-08-08T15:51:17.300718Z 0 [Warning] CA certificate ca.pem is self signed.
+2021-08-08T15:51:17.301587Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2021-08-08T15:51:17.304794Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2021-08-08T15:51:17.305729Z 0 [Note] IPv6 is available.
+2021-08-08T15:51:17.306225Z 0 [Note]   - '::' resolves to '::';
+2021-08-08T15:51:17.306840Z 0 [Note] Server socket created on IP: '::'.
+2021-08-08T15:51:17.309250Z 0 [Note] InnoDB: Buffer pool(s) load completed at 210808 12:51:17
+2021-08-08T15:51:17.355008Z 0 [Note] Event Scheduler: Loaded 0 events
+2021-08-08T15:51:17.355833Z 0 [Note] mysql-5.7.30-winx64\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2021-08-08T15:51:23.046280Z 2 [Note] Aborted connection 2 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-08T15:51:23.046454Z 3 [Note] Aborted connection 3 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-08T15:52:18.559889Z 5 [Note] Aborted connection 5 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-08T15:52:18.559926Z 6 [Note] Aborted connection 6 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-08T15:52:18.560272Z 8 [Note] Aborted connection 8 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-08T15:52:18.560301Z 7 [Note] Aborted connection 7 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-08T15:52:18.560331Z 9 [Note] Aborted connection 9 to db: 'characters' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-08T15:52:18.560362Z 10 [Note] Aborted connection 10 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-08T15:52:18.560391Z 11 [Note] Aborted connection 11 to db: 'world' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-08T15:52:20.857247Z 12 [Note] Aborted connection 12 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-08T15:52:20.857273Z 13 [Note] Aborted connection 13 to db: 'auth' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2021-08-08T15:56:20.278119Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2021-08-08T15:56:20.278707Z 0 [Note] mysql-5.7.30-winx64\bin\mysqld (mysqld 5.7.30) starting as process 11248 ...
+2021-08-08T15:56:20.287149Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2021-08-08T15:56:20.288028Z 0 [Note] InnoDB: Uses event mutexes
+2021-08-08T15:56:20.288575Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2021-08-08T15:56:20.289337Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2021-08-08T15:56:20.290340Z 0 [Note] InnoDB: Number of pools: 1
+2021-08-08T15:56:20.291002Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2021-08-08T15:56:20.294851Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2021-08-08T15:56:20.303366Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2021-08-08T15:56:20.348042Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2021-08-08T15:56:20.351565Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 233997900
+2021-08-08T15:56:20.352369Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 233997909
+2021-08-08T15:56:20.353159Z 0 [Note] InnoDB: Database was not shutdown normally!
+2021-08-08T15:56:20.353799Z 0 [Note] InnoDB: Starting crash recovery.
+2021-08-08T15:56:20.866788Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2021-08-08T15:56:20.867605Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2021-08-08T15:56:20.868678Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2021-08-08T15:56:20.926039Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2021-08-08T15:56:20.935813Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2021-08-08T15:56:20.936876Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2021-08-08T15:56:20.938156Z 0 [Note] InnoDB: Waiting for purge to start
+2021-08-08T15:56:21.002797Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 233997909
+2021-08-08T15:56:21.013517Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2021-08-08T15:56:21.014133Z 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Usuario\Desktop\BlackEMU Projects\mysql-5.7.30-winx64\data\ib_buffer_pool
+2021-08-08T15:56:21.026033Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2021-08-08T15:56:21.027226Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2021-08-08T15:56:21.029884Z 0 [Warning] CA certificate ca.pem is self signed.
+2021-08-08T15:56:21.031074Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2021-08-08T15:56:21.034620Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2021-08-08T15:56:21.035834Z 0 [Note] IPv6 is available.
+2021-08-08T15:56:21.036347Z 0 [Note]   - '::' resolves to '::';
+2021-08-08T15:56:21.036950Z 0 [Note] Server socket created on IP: '::'.
+2021-08-08T15:56:21.038270Z 0 [Note] InnoDB: Buffer pool(s) load completed at 210808 12:56:21
+2021-08-08T15:56:21.087746Z 0 [Note] Event Scheduler: Loaded 0 events
+2021-08-08T15:56:21.088604Z 0 [Note] mysql-5.7.30-winx64\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2021-08-08T15:56:31.131138Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2021-08-08T15:56:31.131618Z 0 [Note] mysql-5.7.30-winx64\bin\mysqld (mysqld 5.7.30) starting as process 12756 ...
+2021-08-08T15:56:31.139887Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2021-08-08T15:56:31.140763Z 0 [Note] InnoDB: Uses event mutexes
+2021-08-08T15:56:31.141283Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2021-08-08T15:56:31.142119Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2021-08-08T15:56:31.143176Z 0 [Note] InnoDB: Number of pools: 1
+2021-08-08T15:56:31.143871Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2021-08-08T15:56:31.147418Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2021-08-08T15:56:31.155681Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2021-08-08T15:56:31.193493Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2021-08-08T15:56:31.196445Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 233997928
+2021-08-08T15:56:31.197306Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 233997937
+2021-08-08T15:56:31.198096Z 0 [Note] InnoDB: Database was not shutdown normally!
+2021-08-08T15:56:31.198729Z 0 [Note] InnoDB: Starting crash recovery.
+2021-08-08T15:56:31.690250Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2021-08-08T15:56:31.691163Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2021-08-08T15:56:31.692318Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2021-08-08T15:56:31.762533Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2021-08-08T15:56:31.771735Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2021-08-08T15:56:31.772810Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2021-08-08T15:56:31.774064Z 0 [Note] InnoDB: Waiting for purge to start
+2021-08-08T15:56:31.826855Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 233997937
+2021-08-08T15:56:31.828155Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2021-08-08T15:56:31.828198Z 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Usuario\Desktop\BlackEMU Projects\mysql-5.7.30-winx64\data\ib_buffer_pool
+2021-08-08T15:56:31.840926Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2021-08-08T15:56:31.842112Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2021-08-08T15:56:31.844986Z 0 [Warning] CA certificate ca.pem is self signed.
+2021-08-08T15:56:31.845863Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2021-08-08T15:56:31.849143Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2021-08-08T15:56:31.850092Z 0 [Note] IPv6 is available.
+2021-08-08T15:56:31.850606Z 0 [Note]   - '::' resolves to '::';
+2021-08-08T15:56:31.851210Z 0 [Note] Server socket created on IP: '::'.
+2021-08-08T15:56:31.853256Z 0 [Note] InnoDB: Buffer pool(s) load completed at 210808 12:56:31
+2021-08-08T15:56:31.899292Z 0 [Note] Event Scheduler: Loaded 0 events
+2021-08-08T15:56:31.900123Z 0 [Note] mysql-5.7.30-winx64\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2021-08-16T15:51:21.693275Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2021-08-16T15:51:21.693837Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 12052 ...
+2021-08-16T15:51:21.733859Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2021-08-16T15:51:21.734784Z 0 [Note] InnoDB: Uses event mutexes
+2021-08-16T15:51:21.735380Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2021-08-16T15:51:21.736237Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2021-08-16T15:51:21.738016Z 0 [Note] InnoDB: Number of pools: 1
+2021-08-16T15:51:21.738861Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2021-08-16T15:51:21.744127Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2021-08-16T15:51:21.752939Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2021-08-16T15:51:21.835098Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2021-08-16T15:51:21.838241Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 233998350
+2021-08-16T15:51:21.839104Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 233998359
+2021-08-16T15:51:21.840066Z 0 [Note] InnoDB: Database was not shutdown normally!
+2021-08-16T15:51:21.840762Z 0 [Note] InnoDB: Starting crash recovery.
+2021-08-16T15:51:23.126450Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2021-08-16T15:51:23.127276Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2021-08-16T15:51:23.128470Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2021-08-16T15:51:23.232695Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2021-08-16T15:51:23.244521Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2021-08-16T15:51:23.245563Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2021-08-16T15:51:23.246758Z 0 [Note] InnoDB: Waiting for purge to start
+2021-08-16T15:51:23.309675Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 233998359
+2021-08-16T15:51:23.311214Z 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Usuario\Desktop\BlackEMU MySQL 5.7.30 Portable\MySQLServer\data\ib_buffer_pool
+2021-08-16T15:51:23.311223Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2021-08-16T15:51:23.341247Z 0 [Note] InnoDB: Buffer pool(s) load completed at 210816 12:51:23
+2021-08-16T15:51:23.345403Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2021-08-16T15:51:23.346573Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2021-08-16T15:51:23.362287Z 0 [Warning] CA certificate ca.pem is self signed.
+2021-08-16T15:51:23.363270Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2021-08-16T15:51:23.376431Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2021-08-16T15:51:23.377437Z 0 [Note] IPv6 is available.
+2021-08-16T15:51:23.377961Z 0 [Note]   - '::' resolves to '::';
+2021-08-16T15:51:23.378590Z 0 [Note] Server socket created on IP: '::'.
+2021-08-16T15:51:24.334514Z 0 [Note] Event Scheduler: Loaded 0 events
+2021-08-16T15:51:24.335398Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2021-08-16T15:59:38.980394Z 0 [Note] --secure-file-priv is set to NULL. Operations related to importing and exporting data are disabled
+2021-08-16T15:59:38.981023Z 0 [Note] MySQLServer\bin\mysqld (mysqld 5.7.30) starting as process 6708 ...
+2021-08-16T15:59:38.996300Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2021-08-16T15:59:38.997271Z 0 [Note] InnoDB: Uses event mutexes
+2021-08-16T15:59:38.997876Z 0 [Note] InnoDB: _mm_lfence() and _mm_sfence() are used for memory barrier
+2021-08-16T15:59:38.998701Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2021-08-16T15:59:38.999796Z 0 [Note] InnoDB: Number of pools: 1
+2021-08-16T15:59:39.000523Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2021-08-16T15:59:39.004759Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2021-08-16T15:59:39.014540Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2021-08-16T15:59:39.060360Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2021-08-16T15:59:39.063887Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 233998378
+2021-08-16T15:59:39.064822Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 233998387
+2021-08-16T15:59:39.065658Z 0 [Note] InnoDB: Database was not shutdown normally!
+2021-08-16T15:59:39.066306Z 0 [Note] InnoDB: Starting crash recovery.
+2021-08-16T15:59:39.569003Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2021-08-16T15:59:39.569869Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2021-08-16T15:59:39.571033Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2021-08-16T15:59:39.684511Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2021-08-16T15:59:39.699001Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2021-08-16T15:59:39.700898Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2021-08-16T15:59:39.703097Z 0 [Note] InnoDB: Waiting for purge to start
+2021-08-16T15:59:39.759903Z 0 [Note] InnoDB: 5.7.30 started; log sequence number 233998387
+2021-08-16T15:59:39.761179Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2021-08-16T15:59:39.761212Z 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Usuario\Desktop\BlackEMU MySQL 5.7.30 Portable\MySQLServer\data\ib_buffer_pool
+2021-08-16T15:59:39.774126Z 0 [Note] Found ca.pem, server-cert.pem and server-key.pem in data directory. Trying to enable SSL support using them.
+2021-08-16T15:59:39.775342Z 0 [Note] Skipping generation of SSL certificates as certificate files are present in data directory.
+2021-08-16T15:59:39.778111Z 0 [Warning] CA certificate ca.pem is self signed.
+2021-08-16T15:59:39.779029Z 0 [Note] Skipping generation of RSA key pair as key files are present in data directory.
+2021-08-16T15:59:39.782336Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2021-08-16T15:59:39.783376Z 0 [Note] IPv6 is available.
+2021-08-16T15:59:39.783400Z 0 [Note] InnoDB: Buffer pool(s) load completed at 210816 12:59:39
+2021-08-16T15:59:39.784201Z 0 [Note]   - '::' resolves to '::';
+2021-08-16T15:59:39.785087Z 0 [Note] Server socket created on IP: '::'.
+2021-08-16T15:59:39.835681Z 0 [Note] Event Scheduler: Loaded 0 events
+2021-08-16T15:59:39.836556Z 0 [Note] MySQLServer\bin\mysqld: ready for connections.
+Version: '5.7.30'  socket: ''  port: 3306  MySQL Community Server (GPL)
